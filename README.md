@@ -14,7 +14,6 @@ TypeScript React Next.js Node.js Python/Django Java Kotlin C#/.NET PostgreSQL Do
 - [ShieldMail](https://github.com/AdamSzr/shildmail) (master's thesis) — email service with MFA/FIDO2, phishing resistance analysis in Wireshark
 - [Beheer](https://github.com/AdamSzr/Beheer) (engineering thesis) — application for secure code change deployment (Blitz.js, C#, Prisma)
 - [Kerplank](https://github.com/AdamSzr/Kerplank-frontend) — Jira-like project management app (drag & drop task board, real-time chat, file module)
-- [AMW-zespolowe_przedsiewziecia](https://github.com/AdamSzr/AMW-zespolowe_przedsiewziecia) — team project from the Naval Academy (Express + Gatsby)
 - [Sun](https://github.com/AdamSzr/sun) — modular home hub app (drive, todo, real-time chat, geo maps, spotlight posts) with authentication and role-based access (Next.js, Prisma, PostgreSQL, WebSockets)
 
 [GitHub](https://github.com/AdamSzr) · [LinkedIn](https://www.linkedin.com/in/adam-szreiber) · [adam.szr98@gmail.com](mailto:adam.szr98@gmail.com)
